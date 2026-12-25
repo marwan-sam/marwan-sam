@@ -95,45 +95,6 @@ All-in-one bilingual (Arabic RTL & English LTR) EdTech SaaS platform unifying a 
 
 ---
 
-## Active Builds & Command Center
-
-| Project | Status / Stage | Progress | Repository |
-| :--- | :--- | :--- | :--- |
-| **Mostafa — Marketing Agency** | Lead — Discovery Call · Discovery | `░░░░░░░░░░` 0% | — |
-| **Royal-Brand (Private 🔒)** `Private Repo` | قيد التشغيل · client_review | `█████████░` 85% | [Repo](https://github.com/marwan-sam/Royal-Brand) |
-| **Portolie and SYS Command center** `👤 مشروعي الخاص` | قيد التطوير والتنفيذ | `███░░░░░░░` 30% | — |
-| **AUT OIL** `👤 Personal / Freelance` | مربوط بـ GitHub (marwan-sam/aut-oil) · delivered | `██████████` 100% | [Repo](https://github.com/marwan-sam/AUT-oil-project) |
-| **Portfolio & Command Center** `👤 Personal / Freelance` | مربوط بـ GitHub (marwan-sam/My-profile) · production | `██████████` 95% | — |
-
----
-
-## Experience
-
-### Technical Project Specialist @ AGH International Group
-_Sept 2024 – Present · PRODUCTION & OPS_
-
-Leading technical delivery, microservices architecture, and automated release gates across enterprise software operations.
-
-### .NET Trainee Developer @ MS-Design and Going Infinity
-_Sept 2023 – Dec 2023 · CERTIFIED_
-
-Built scalable C# / ASP.NET Core backends, database migrations, repository patterns, and API integration pipelines.
-
-### Competitive Programmer & Algorithmic Problem Solver @ ECPC 2022 — Egyptian Collegiate Programming Contest
-_June 2022 · ECPC FINALIST_
-
-Qualified as an official national finalist competing in high-concurrency algorithmic challenges, graph theory, and dynamic programming.
-
----
-
-## Education
-
-**Egyptian E-Learning University (EELU) — VERIFIED BACHELOR DEGREE**
-Alexandria University Campus · Faculty of Computers & Information
-- **GPA / Standing:** 3.11 / 4.00
-
----
-
 ## GitHub Analytics
 
 <div align="center">
