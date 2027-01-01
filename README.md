@@ -37,7 +37,7 @@ Deep-dives into production architectures, AI-powered platforms, and full-stack e
 ![.NET 8 / C#](https://img.shields.io/badge/.NET%208%20%2F%20C%23-0f172a?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-0f172a?style=flat-square) ![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-0f172a?style=flat-square) ![Node.js & TypeScript](https://img.shields.io/badge/Node.js%20%26%20TypeScript-0f172a?style=flat-square) ![Laravel 13 / PHP 8.4](https://img.shields.io/badge/Laravel%2013%20%2F%20PHP%208.4-0f172a?style=flat-square) ![PostgreSQL & SQL Server](https://img.shields.io/badge/PostgreSQL%20%26%20SQL%20Server-0f172a?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-0f172a?style=flat-square) ![RESTful APIs](https://img.shields.io/badge/RESTful%20APIs-0f172a?style=flat-square) ![Microservices](https://img.shields.io/badge/Microservices-0f172a?style=flat-square)
 
 ### Frontend & Mobile Engineering
-![React 19](https://img.shields.io/badge/React%2019-1e3a5f?style=flat-square) ![Next.js 14](https://img.shields.io/badge/Next.js%2014-1e3a5f?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-1e3a5f?style=flat-square) ![JavaScript (ES6+)](https://img.shields.io/badge/JavaScript%20(ES6%2B)-1e3a5f?style=flat-square) ![HTML5 & CSS3](https://img.shields.io/badge/HTML5%20%26%20CSS3-1e3a5f?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1e3a5f?style=flat-square) ![Redux](https://img.shields.io/badge/Redux-1e3a5f?style=flat-square) ![Flutter & Dart](https://img.shields.io/badge/Flutter%20%26%20Dart-1e3a5f?style=flat-square)
+![React 19](https://img.shields.io/badge/React%2019-1e3a5f?style=flat-square) ![Next.js 15+](https://img.shields.io/badge/Next.js%2015%2B-1e3a5f?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-1e3a5f?style=flat-square) ![JavaScript (ES6+)](https://img.shields.io/badge/JavaScript%20(ES6%2B)-1e3a5f?style=flat-square) ![HTML5 & CSS3](https://img.shields.io/badge/HTML5%20%26%20CSS3-1e3a5f?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1e3a5f?style=flat-square) ![Redux](https://img.shields.io/badge/Redux-1e3a5f?style=flat-square) ![Flutter & Dart](https://img.shields.io/badge/Flutter%20%26%20Dart-1e3a5f?style=flat-square)
 
 ### Cloud, DevOps & Testing
 ![Docker](https://img.shields.io/badge/Docker-1e293b?style=flat-square) ![Git & GitHub Actions CI/CD](https://img.shields.io/badge/Git%20%26%20GitHub%20Actions%20CI%2FCD-1e293b?style=flat-square) ![xUnit & Jest](https://img.shields.io/badge/xUnit%20%26%20Jest-1e293b?style=flat-square) ![Linux & Bash](https://img.shields.io/badge/Linux%20%26%20Bash-1e293b?style=flat-square) ![AWS / Vercel](https://img.shields.io/badge/AWS%20%2F%20Vercel-1e293b?style=flat-square) ![Nginx](https://img.shields.io/badge/Nginx-1e293b?style=flat-square) ![Agile / Scrum](https://img.shields.io/badge/Agile%20%2F%20Scrum-1e293b?style=flat-square)
@@ -60,17 +60,6 @@ High-traffic luxury e-commerce storefront and multi-branch inventory ERP built w
 
 **Links:** [Live Site](https://royal-brand-39.com/) · [Live Demo](https://staging-royalbrand.marwan-sam.dev) · _Private Repository_
 
-### Mrs. Sarah Platform (Pediatric Speech Therapy) — _Completed & Deployed_
-> **Pediatric Speech Therapy & Dynamic Clinical Assessment Platform**
-
-Bilingual (AR/EN, RTL) clinical intake, dynamic diagnostic assessment engine, daily pediatric program scheduler, and strict role-based parent/specialist portals built with Laravel 13, PHP 8.4, Tailwind CSS, Alpine.js, and PostgreSQL/SQLite on Vercel Serverless.
-
-**Tech Stack:** `Laravel 13` · `PHP 8.4` · `Tailwind CSS` · `Alpine.js` · `PostgreSQL` · `Vercel Serverless`
-
-**Highlights:** **14** Database Entities | **3** Role Portals | **RTL/LTR** Arabic-First UI
-
-**Links:** [Live Site](https://mrs-sarah.vercel.app/) · [Live Demo](https://mrs-sarah.vercel.app/) · [GitHub](https://github.com/marwan-sam/a7gz-doctor-help-child)
-
 ### Smart Parking (AI Platform) — _Delivered & Verified (A+)_
 > **Autonomous IoT Parking & Plate Recognition Platform**
 
@@ -82,6 +71,17 @@ Autonomous IoT parking & license plate recognition platform built with .NET 8, F
 
 **Links:** [Live Site](https://smart-parking.marwan-sam.dev) · [Live Demo](https://smart-parking-demo.marwan-sam.dev) · [GitHub](https://github.com/marwan-sam/smart-parking)
 
+### Mrs. Sarah Platform (Pediatric Speech Therapy) — _Completed & Deployed_
+> **Pediatric Speech Therapy & Dynamic Clinical Assessment Platform**
+
+Bilingual (AR/EN, RTL) clinical intake, dynamic diagnostic assessment engine, daily pediatric program scheduler, and strict role-based parent/specialist portals built with Laravel 13, PHP 8.4, Tailwind CSS, Alpine.js, and PostgreSQL/SQLite on Vercel Serverless.
+
+**Tech Stack:** `Laravel 13` · `PHP 8.4` · `Tailwind CSS` · `Alpine.js` · `PostgreSQL` · `Vercel Serverless`
+
+**Highlights:** **14** Database Entities | **3** Role Portals | **RTL/LTR** Arabic-First UI
+
+**Links:** [Live Site](https://mrs-sarah.vercel.app/) · [Live Demo](https://mrs-sarah.vercel.app/) · [GitHub](https://github.com/marwan-sam/a7gz-doctor-help-child)
+
 ### EDUCATION — Learning & Academy Control Center — _Live SaaS & Interactive Sandbox_
 > **Run Your Entire Academy from One Bilingual Control Center**
 
@@ -91,7 +91,7 @@ All-in-one bilingual (Arabic RTL & English LTR) EdTech SaaS platform unifying a 
 
 **Highlights:** **5 Roles** RBAC Portals | **AR/EN · Dark/Light** Bilingual & Themes | **Anti-Piracy** Content Protection
 
-**Links:** [Live Site](https://edu-learn-hub.vercel.app/) · _Private Repository_
+**Links:** [Live Site](https://edu-learn-hub.vercel.app/) · [Live Demo](https://edu-learn-hub.vercel.app/dashboard) · _Private Repository_ · [Classroom Player (/learn)](https://edu-learn-hub.vercel.app/learn) · [Certificate Verification (/verify)](https://edu-learn-hub.vercel.app/verify) · [Admin Sandbox (/dashboard)](https://edu-learn-hub.vercel.app/dashboard)
 
 ---
 
@@ -112,7 +112,7 @@ All-in-one bilingual (Arabic RTL & English LTR) EdTech SaaS platform unifying a 
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-marwan.sameh.work%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marwan.sameh.work@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marwan-sam-67306237b/) [![GitHub](https://img.shields.io/badge/GitHub-%40marwan--sam-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marwan-sam)
+[![Email](https://img.shields.io/badge/Email-marwan.sameh.dev%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marwan.sameh.dev@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marwan-sam-67306237b/) [![GitHub](https://img.shields.io/badge/GitHub-%40marwan--sam-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marwan-sam)
 
 <sub>Synced via Command Center</sub>
 
